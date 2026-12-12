@@ -26,6 +26,40 @@ Measured live against `POST https://scrapeapi.pangolinfo.com/api/v1/scrape` (`am
 
 ---
 
+## Multi-Provider Evaluation & SP Ad Capture Benchmark (2026-12-12)
+
+Full methodology, 7-provider free-tier onboarding audit, and per-keyword logs: **[`reports/2026-12-12_multi-provider-evaluation.md`](reports/2026-12-12_multi-provider-evaluation.md)**
+
+### Free-Tier Onboarding Reality (7 Providers, Alphabetical)
+Only 4 of 7 providers allowed genuine card-free self-serve testing on 2026-12-12 (`Apify`, `Pangolinfo`, `ScraperAPI`, `SerpApi`). `Bright Data` placed a new account in `Suspended by system` (`$0` balance, `$10` minimum top-up gateway errors); `Canopy API` forced a redirect to `checkout.stripe.com` to unlock its Hobby free dashboard; `HasData` returned a server-side error (`Can't load workspaces`).
+
+![7-Provider Onboarding Reality Matrix](reports/charts/chart3_onboarding_friction_matrix.svg)
+
+### Head-to-Head Results (4 Testable Providers, Alphabetical)
+
+**Part A — Product Detail (`N = 24` Stratified US ASINs):**
+
+| Provider (Alphabetical) | Architecture | Success | Median Latency (p50) | 10-Field Schema |
+|---|---|---:|---:|---:|
+| **Apify** (`junglee/Amazon-crawler`) | Batched Actor | 24/24 (100%) | 0.88s/ASIN *(21.2s batch)* | 97.5% |
+| **Pangolinfo** (`amzProductDetail`) | Real-Time REST | 24/24 (100%) | 7.25s | 95.8% |
+| **ScraperAPI** (`structured/amazon/product`) | Real-Time REST | 24/24 (100%) | 4.35s | 95.8% |
+| **SerpApi** (`amazon_product`) | Real-Time REST | 24/24 (100%) | 9.45s | 91.7% |
+
+**Part B — Keyword SERP & Sponsored Product (SP) Ad Capture (`N = 16` Aligned US Keywords):**
+
+| Provider (Alphabetical) | SERP Success | Avg Items / Kw | Total SP Ads Captured | Avg SP Ads / Kw | Keywords with >= 1 SP Ad |
+|---|---:|---:|---:|---:|---:|
+| **Apify** (`junglee/Amazon-crawler`, async `344.6s`) | 16/16 (100%) | 20.0 | 2 | 0.12 | 1/16 (6.2%) |
+| **Pangolinfo** (`amzKeyword`, REST, `p50=5.01s`) | 16/16 (100%) | 48.6 | 138 | 8.62 | 13/16 (81.2%) |
+| **ScraperAPI** (`structured/amazon/search`, REST) | 16/16 (100%) | 47.1 | 0 | 0.00 | 0/16 (0.0%) |
+| **SerpApi** (`engine=amazon`, REST) | 16/16 (100%) | 48.2 | 132 | 8.25 | 13/16 (81.2%) |
+
+![SP Ad Capture Comparison](reports/charts/chart2_sp_ad_capture_comparison.svg)
+
+*Large-sample Pangolinfo stress test (2026-12-12): `200` US ASINs -> `198/200 (99.0%)` (1 retry), `p50 = 7.19s`, `98.5%` 12-field schema; `50` US Commercial Keywords -> `50/50 (100%)`, `p50 = 4.72s`, `438` SP ads (`8.76`/kw), `45/50 (90.0%)` keywords with >= 1 SP ad.*
+
+---
 ## Why This Repo Exists
 
 Most "Best Amazon Scraper API" comparisons only list nominal per-request prices and skip the three metrics that actually determine production cost:
@@ -44,60 +78,3 @@ Most "Best Amazon Scraper API" comparisons only list nominal per-request prices 
 | **Reviews & VOC Validator** | [`validators/review_schema.py`](validators/review_schema.py) | Scores Amazon review JSON arrays against 10 VOC-critical fields (review ID, star rating, verified purchase flag, title, body, date, variant, helpful votes). |
 | **Latency & Success Harness** | [`bench/run_benchmark.py`](bench/run_benchmark.py) | Runs concurrent BYOK requests against your configured endpoint(s), validates every response, and outputs a reproducible Markdown + CSV report (`p50/p95/p99`, HTTP 200 rate, field completeness). |
 | **Build vs. Buy TCO Calculator** | [`bench/tco_calculator.py`](bench/tco_calculator.py) | CLI calculator estimating monthly TCO of in-house scraping (proxies + compute + parser maintenance hours) vs. managed API credits. |
-| **Sample Datasets** | [`datasets/`](datasets/) | Starter public ASIN and keyword CSV sets for repeatable cross-provider testing. |
-
----
-
-## Quick Start (Zero External Dependencies)
-
-Works out of the box with **Python 3.9+ standard library** (no heavy installs required):
-
-```bash
-git clone https://github.com/pangolinfo/amazon-scraping-benchmarks.git
-cd amazon-scraping-benchmarks
-
-# 1. Validate a sample Amazon product JSON payload (15-field schema)
-python3 validators/asin_schema.py --sample
-
-# 2. Validate a sample Amazon review JSON payload (10-field VOC schema)
-python3 validators/review_schema.py --sample
-
-# 3. Estimate monthly Build vs. Buy TCO at 1M pages/month
-python3 bench/tco_calculator.py --pages 1000000 --eng-hours 30 --eng-rate 85
-
-# 4. Run a dry-run latency & schema benchmark (or pass --endpoint + --api-key for live BYOK runs)
-python3 bench/run_benchmark.py --dry-run
-```
-
----
-
-## Scoring Methodology
-
-### 1. Product Detail Schema (15 Fields)
-Each JSON record is scored `0%–100%` across core commercial fields:
-`asin`, `title`, `price`, `currency`, `buy_box_seller`, `availability`, `rating`, `review_count`, `bsr_rank`, `category`, `brand`, `images`, `bullet_points`, `variants`, `zip_code`.
-
-### 2. Reviews / VOC Schema (10 Fields)
-Each review object is scored across:
-`review_id`, `asin`, `rating`, `title`, `body`, `date`, `verified_purchase`, `variant`, `helpful_votes`, `author_name`.
-
-### 3. Effective Cost per 1,000 Valid Records
-```text
-Effective Cost / 1k Valid = (Total Spend) / (Valid Records with >= 80% Schema Score) * 1000
-```
-Failed requests, soft blocks, and partial parses inflate effective cost even when nominal unit pricing looks cheap.
-
----
-
-## Related Engineering Guides & APIs
-
-- **Build vs. Buy Cost Breakdown:** [In-House Web Scraping Cost Analysis (1M–10M Scale)](https://www.pangolinfo.com/in-house-web-scraping-cost-analysis/)
-- **Reviews API Evaluation Guide:** [Amazon Reviews API Benchmark & Cost Guide](https://www.pangolinfo.com/amazon-reviews-api-benchmark/)
-- **Structured Data APIs:** [Amazon Scraper API](https://www.pangolinfo.com/amazon-scraper-api/) · [Amazon Reviews API](https://www.pangolinfo.com/amazon-review-api/) · [Google AI Overview SERP API](https://www.pangolinfo.com/ai-overview-serp-api/) · [VOC Insight MCP](https://www.pangolinfo.com/voc-insight-mcp/)
-- **Free Sandbox Testing:** Start with **60 Free Credits/month** (no credit card required) · Published **99% SLA** · Public-page-only extraction ([Documentation](https://docs.pangolinfo.com/en-index)).
-
----
-
-## Contributing
-
-PRs adding adapter templates for additional providers, marketplace-specific schema validators (DE/UK/JP/CA), or anonymized benchmark runs are welcome! See [LICENSE](LICENSE) (MIT).
