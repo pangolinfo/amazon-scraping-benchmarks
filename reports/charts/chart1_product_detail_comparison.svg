@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 13px; fill: #475569; }
+      .panel-title { font-size: 15px; font-weight: 700; fill: #0F172A; }
+      .panel-sub { font-size: 12px; fill: #64748B; }
+      .label { font-size: 12.5px; font-weight: 600; fill: #1E293B; }
+      .sublabel { font-size: 11px; fill: #64748B; }
+      .val { font-size: 14px; font-weight: 700; fill: #0F172A; }
+      .axis { font-size: 11px; fill: #64748B; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1280" height="540" fill="#FFFFFF" rx="12"/>
+  <rect x="1" y="1" width="1278" height="538" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="12"/>
+
+  <text x="40" y="44" class="title">Part A: Amazon Product Detail Extraction Benchmark (N = 24 Stratified US ASINs)</text>
+  <text x="40" y="66" class="subtitle">Run Date: 2026-12-12 (UTC) · Strictly Alphabetical Order · All 4 Tested Providers Achieved 24/24 (100.0%) Success Rate</text>
+
+  <!-- Left Panel: Schema Completeness -->
+  <rect x="40" y="90" width="580" height="390" fill="#F8FAFC" stroke="#E2E8F0" rx="10"/>
+  <text x="64" y="122" class="panel-title">10-Field Schema Completeness (%)</text>
+  <text x="64" y="140" class="panel-sub">Title, Price, Rating, Reviews, Brand, Stock, Images, Bullets, Category, ASIN</text>
+
+  <!-- Gridlines (85% to 100%, y=400 is 85%, y=180 is 100% -> 14.67px per %) -->
+  <line x1="90" y1="180" x2="590" y2="180" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="82" y="184" text-anchor="end" class="axis">100%</text>
+  <line x1="90" y1="253" x2="590" y2="253" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="82" y="257" text-anchor="end" class="axis">95%</text>
+  <line x1="90" y1="327" x2="590" y2="327" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="82" y="331" text-anchor="end" class="axis">90%</text>
+  <line x1="90" y1="400" x2="590" y2="400" stroke="#CBD5E1"/>
+  <text x="82" y="404" text-anchor="end" class="axis">85%</text>
+
+  <!-- Bars Left -->
+  <!-- Apify 97.5% -> y = 400 - (12.5*14.67) = 217 -->
+  <rect x="122" y="217" width="76" height="183" fill="#6366F1" rx="6"/>
+  <text x="160" y="207" text-anchor="middle" class="val">97.5%</text>
+  <text x="160" y="424" text-anchor="middle" class="label">Apify</text>
+  <text x="160" y="440" text-anchor="middle" class="sublabel">Batched Actor</text>
+
+  <!-- Pangolinfo 95.8% -> y = 400 - (10.8*14.67) = 242 -->
+  <rect x="242" y="242" width="76" height="158" fill="#F97316" rx="6"/>
+  <text x="280" y="232" text-anchor="middle" class="val">95.8%</text>
+  <text x="280" y="424" text-anchor="middle" class="label">Pangolinfo</text>
+  <text x="280" y="440" text-anchor="middle" class="sublabel">REST API</text>
+
+  <!-- ScraperAPI 95.8% -> y = 242 -->
+  <rect x="362" y="242" width="76" height="158" fill="#3B82F6" rx="6"/>
+  <text x="400" y="232" text-anchor="middle" class="val">95.8%</text>
+  <text x="400" y="424" text-anchor="middle" class="label">ScraperAPI</text>
+  <text x="400" y="440" text-anchor="middle" class="sublabel">REST API</text>
+
+  <!-- SerpApi 91.7% -> y = 400 - (6.7*14.67) = 302 -->
+  <rect x="482" y="302" width="76" height="98" fill="#10B981" rx="6"/>
+  <text x="520" y="292" text-anchor="middle" class="val">91.7%</text>
+  <text x="520" y="424" text-anchor="middle" class="label">SerpApi</text>
+  <text x="520" y="440" text-anchor="middle" class="sublabel">REST API</text>
+
+  <!-- Right Panel: Latency -->
+  <rect x="660" y="90" width="580" height="390" fill="#F8FAFC" stroke="#E2E8F0" rx="10"/>
+  <text x="684" y="122" class="panel-title">Median Latency (p50) vs Batched Throughput (Seconds)</text>
+  <text x="684" y="140" class="panel-sub">Lower is faster · REST APIs run with 4 concurrent workers + 1 retry</text>
+
+  <!-- Gridlines (0s to 10s, y=400 is 0s, y=180 is 10s -> 22px per s) -->
+  <line x1="710" y1="180" x2="1210" y2="180" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="702" y="184" text-anchor="end" class="axis">10s</text>
+  <line x1="710" y1="235" x2="1210" y2="235" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="702" y="239" text-anchor="end" class="axis">7.5s</text>
+  <line x1="710" y1="290" x2="1210" y2="290" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="702" y="294" text-anchor="end" class="axis">5.0s</text>
+  <line x1="710" y1="345" x2="1210" y2="345" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="702" y="349" text-anchor="end" class="axis">2.5s</text>
+  <line x1="710" y1="400" x2="1210" y2="400" stroke="#CBD5E1"/>
+  <text x="702" y="404" text-anchor="end" class="axis">0s</text>
+
+  <!-- Apify 0.88s -> h=19 -->
+  <rect x="742" y="381" width="76" height="19" fill="#6366F1" rx="4"/>
+  <text x="780" y="371" text-anchor="middle" class="val">0.88s*</text>
+  <text x="780" y="424" text-anchor="middle" class="label">Apify*</text>
+  <text x="780" y="440" text-anchor="middle" class="sublabel">21.2s / 24 batch</text>
+
+  <!-- Pangolinfo 7.25s -> h=160 -->
+  <rect x="862" y="240" width="76" height="160" fill="#F97316" rx="6"/>
+  <text x="900" y="230" text-anchor="middle" class="val">7.25s</text>
+  <text x="900" y="424" text-anchor="middle" class="label">Pangolinfo</text>
+  <text x="900" y="440" text-anchor="middle" class="sublabel">p95: 17.96s</text>
+
+  <!-- ScraperAPI 4.35s -> h=96 -->
+  <rect x="982" y="304" width="76" height="96" fill="#3B82F6" rx="6"/>
+  <text x="1020" y="294" text-anchor="middle" class="val">4.35s</text>
+  <text x="1020" y="424" text-anchor="middle" class="label">ScraperAPI</text>
+  <text x="1020" y="440" text-anchor="middle" class="sublabel">p95: 14.76s</text>
+
+  <!-- SerpApi 9.45s -> h=208 -->
+  <rect x="1102" y="192" width="76" height="208" fill="#10B981" rx="6"/>
+  <text x="1140" y="182" text-anchor="middle" class="val">9.45s</text>
+  <text x="1140" y="424" text-anchor="middle" class="label">SerpApi</text>
+  <text x="1140" y="440" text-anchor="middle" class="sublabel">p95: 16.13s</text>
+
+  <text x="40" y="512" class="foot">*Apify ran as a single batched Actor (21.2s total wall time for 24 ASINs = 0.88s/ASIN average), not single-request real-time REST. Reproducible dataset: github.com/pangolinfo/amazon-scraping-benchmarks</text>
+</svg>

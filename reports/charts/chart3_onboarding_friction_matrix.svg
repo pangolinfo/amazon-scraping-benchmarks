@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="560" viewBox="0 0 1280 560">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 13px; fill: #475569; }
+      .th { font-size: 12.5px; font-weight: 700; fill: #FFFFFF; }
+      .prov { font-size: 13px; font-weight: 700; fill: #0F172A; }
+      .cell { font-size: 12px; fill: #334155; }
+      .note { font-size: 11.5px; fill: #334155; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1280" height="560" fill="#FFFFFF" rx="12"/>
+  <rect x="1" y="1" width="1278" height="558" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="12"/>
+
+  <text x="40" y="44" class="title">Developer Onboarding &amp; Free-Tier Reality Audit: 7 Amazon Scraping API Providers</text>
+  <text x="40" y="66" class="subtitle">Evaluated 2026-12-12 using fresh developer accounts (Google OAuth / Email) · Strictly Alphabetical Order</text>
+
+  <!-- Table Header -->
+  <rect x="40" y="100" width="1200" height="48" fill="#0F172A" rx="8"/>
+  <rect x="40" y="138" width="1200" height="10" fill="#0F172A"/>
+  <text x="56" y="129" class="th">Provider</text>
+  <text x="195" y="129" class="th">Advertised Free Tier</text>
+  <text x="365" y="129" class="th">Card Required?</text>
+  <text x="536" y="129" text-anchor="middle" class="th">Status</text>
+  <text x="604" y="129" class="th">Observed Onboarding &amp; Testing Reality (2026-12-12)</text>
+  
+  <rect x="40" y="148" width="1200" height="52" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="56" y="179" class="prov">Apify</text>
+  <text x="195" y="179" class="cell">$5/mo Free Plan</text>
+  <text x="365" y="179" class="cell">No</text>
+  <rect x="490" y="161" width="92" height="26" fill="#DCFCE7" rx="13"/>
+  <text x="536" y="178" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">PASSED</text>
+  <text x="604" y="179" class="note">Instant Google sign-in; 90-day API token created; batched Actor completed Part A (21.2s) & Part B async (344.6s).</text>
+  <rect x="40" y="200" width="1200" height="52" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="56" y="231" class="prov">Bright Data</text>
+  <text x="195" y="231" class="cell">Free trial advertised</text>
+  <text x="365" y="231" class="cell">Yes ($10 min)</text>
+  <rect x="490" y="213" width="92" height="26" fill="#FEE2E2" rx="13"/>
+  <text x="536" y="230" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991B1B">BLOCKED</text>
+  <text x="604" y="231" class="note">New account marked 'Suspended by system' ($0 balance); $10 minimum top-up hit repeated payment gateway errors.</text>
+  <rect x="40" y="252" width="1200" height="52" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="56" y="283" class="prov">Canopy API</text>
+  <text x="195" y="283" class="cell">100 req/mo (Hobby)</text>
+  <text x="365" y="283" class="cell">Stripe Checkout</text>
+  <rect x="490" y="265" width="92" height="26" fill="#FEF3C7" rx="13"/>
+  <text x="536" y="282" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">GATED</text>
+  <text x="604" y="283" class="note">Google sign-in worked, but /dashboard forced redirect to /subscribe -> checkout.stripe.com to unlock.</text>
+  <rect x="40" y="304" width="1200" height="52" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="56" y="335" class="prov">HasData</text>
+  <text x="195" y="335" class="cell">$0/mo Free Tier</text>
+  <text x="365" y="335" class="cell">No</text>
+  <rect x="490" y="317" width="92" height="26" fill="#FEE2E2" rx="13"/>
+  <text x="536" y="334" text-anchor="middle" font-size="11.5" font-weight="700" fill="#991B1B">ERROR</text>
+  <text x="604" y="335" class="note">Google sign-in returned server error: 'Can't load workspaces - Something went wrong on our side'.</text>
+  <rect x="40" y="356" width="1200" height="52" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="56" y="387" class="prov">Pangolinfo</text>
+  <text x="195" y="387" class="cell">60 Credits/mo Free</text>
+  <text x="365" y="387" class="cell">No</text>
+  <rect x="490" y="369" width="92" height="26" fill="#DCFCE7" rx="13"/>
+  <text x="536" y="386" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">PASSED</text>
+  <text x="604" y="387" class="note">Instant API key; real-time REST (amzProductDetail & amzKeyword) with US ZIP 10041 completed 40/40.</text>
+  <rect x="40" y="408" width="1200" height="52" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="56" y="439" class="prov">ScraperAPI</text>
+  <text x="195" y="439" class="cell">1,000 Credits/mo</text>
+  <text x="365" y="439" class="cell">No</text>
+  <rect x="490" y="421" width="92" height="26" fill="#DCFCE7" rx="13"/>
+  <text x="536" y="438" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">PASSED</text>
+  <text x="604" y="439" class="note">Instant Google sign-in; 5 credits/call for Amazon structured endpoints (200 req/mo); completed 40/40.</text>
+  <rect x="40" y="460" width="1200" height="52" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
+  <text x="56" y="491" class="prov">SerpApi</text>
+  <text x="195" y="491" class="cell">250 Searches/mo</text>
+  <text x="365" y="491" class="cell">No</text>
+  <rect x="490" y="473" width="92" height="26" fill="#DCFCE7" rx="13"/>
+  <text x="536" y="490" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">PASSED</text>
+  <text x="604" y="491" class="note">Instant Google sign-in; amazon_product and amazon engines active on Free Plan; completed 40/40.</text>
+
+  <text x="40" y="534" class="foot">Only 4 of 7 providers allowed true card-free self-serve testing on 2026-12-12 (Apify, Pangolinfo, ScraperAPI, SerpApi). Source: github.com/pangolinfo/amazon-scraping-benchmarks</text>
+</svg>

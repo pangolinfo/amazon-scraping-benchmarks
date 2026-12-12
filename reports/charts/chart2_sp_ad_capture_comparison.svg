@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="540" viewBox="0 0 1280 540">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-size: 13px; fill: #475569; }
+      .panel-title { font-size: 15px; font-weight: 700; fill: #0F172A; }
+      .panel-sub { font-size: 12px; fill: #64748B; }
+      .label { font-size: 12.5px; font-weight: 600; fill: #1E293B; }
+      .sublabel { font-size: 11px; fill: #64748B; }
+      .val { font-size: 14.5px; font-weight: 700; fill: #0F172A; }
+      .axis { font-size: 11px; fill: #64748B; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1280" height="540" fill="#FFFFFF" rx="12"/>
+  <rect x="1" y="1" width="1278" height="538" fill="none" stroke="#E2E8F0" stroke-width="1.5" rx="12"/>
+
+  <text x="40" y="44" class="title">Part B: Amazon Keyword SERP &amp; Sponsored Product (SP) Ad Capture (N = 16 US Keywords)</text>
+  <text x="40" y="66" class="subtitle">Run Date: 2026-12-12 (UTC) · All 4 Tested Providers Achieved 16/16 (100%) SERP Success · Explicit Sponsored Flags Verified</text>
+
+  <!-- Left Panel: Total SP Ads -->
+  <rect x="40" y="90" width="580" height="390" fill="#F8FAFC" stroke="#E2E8F0" rx="10"/>
+  <text x="64" y="122" class="panel-title">Total Sponsored Product (SP) Ads Captured</text>
+  <text x="64" y="140" class="panel-sub">Sum of verified sponsored placements across 16 commercial keywords (8 categories x 2)</text>
+
+  <!-- Gridlines 0 to 140 (y=400 is 0, y=190 is 140 -> 1.5px per ad) -->
+  <line x1="90" y1="190" x2="590" y2="190" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="82" y="194" text-anchor="end" class="axis">140</text>
+  <line x1="90" y1="250" x2="590" y2="250" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="82" y="254" text-anchor="end" class="axis">100</text>
+  <line x1="90" y1="325" x2="590" y2="325" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="82" y="329" text-anchor="end" class="axis">50</text>
+  <line x1="90" y1="400" x2="590" y2="400" stroke="#CBD5E1"/>
+  <text x="82" y="404" text-anchor="end" class="axis">0</text>
+
+  <!-- Apify: 2 ads -> h=4 -->
+  <rect x="122" y="396" width="76" height="4" fill="#6366F1" rx="2"/>
+  <text x="160" y="386" text-anchor="middle" class="val">2 ads</text>
+  <text x="160" y="424" text-anchor="middle" class="label">Apify</text>
+  <text x="160" y="440" text-anchor="middle" class="sublabel">Async (344.6s)</text>
+
+  <!-- Pangolinfo: 138 ads -> h=207 -->
+  <rect x="242" y="193" width="76" height="207" fill="#F97316" rx="6"/>
+  <text x="280" y="183" text-anchor="middle" class="val">138 ads</text>
+  <text x="280" y="424" text-anchor="middle" class="label">Pangolinfo</text>
+  <text x="280" y="440" text-anchor="middle" class="sublabel">8.62 ads / kw</text>
+
+  <!-- ScraperAPI: 0 ads -> h=2 -->
+  <rect x="362" y="398" width="76" height="2" fill="#3B82F6" rx="1"/>
+  <text x="400" y="388" text-anchor="middle" class="val">0 ads</text>
+  <text x="400" y="424" text-anchor="middle" class="label">ScraperAPI</text>
+  <text x="400" y="440" text-anchor="middle" class="sublabel">0.00 ads / kw</text>
+
+  <!-- SerpApi: 132 ads -> h=198 -->
+  <rect x="482" y="202" width="76" height="198" fill="#10B981" rx="6"/>
+  <text x="520" y="192" text-anchor="middle" class="val">132 ads</text>
+  <text x="520" y="424" text-anchor="middle" class="label">SerpApi</text>
+  <text x="520" y="440" text-anchor="middle" class="sublabel">8.25 ads / kw</text>
+
+  <!-- Right Panel: Keyword Coverage % -->
+  <rect x="660" y="90" width="580" height="390" fill="#F8FAFC" stroke="#E2E8F0" rx="10"/>
+  <text x="684" y="122" class="panel-title">Keywords Returning >= 1 SP Ad (%)</text>
+  <text x="684" y="140" class="panel-sub">Share of 16 aligned US commercial keywords where SP ads were extracted</text>
+
+  <!-- Gridlines 0% to 100% (y=400 is 0%, y=180 is 100% -> 2.2px per %) -->
+  <line x1="710" y1="180" x2="1210" y2="180" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="702" y="184" text-anchor="end" class="axis">100%</text>
+  <line x1="710" y1="235" x2="1210" y2="235" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="702" y="239" text-anchor="end" class="axis">75%</text>
+  <line x1="710" y1="290" x2="1210" y2="290" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="702" y="294" text-anchor="end" class="axis">50%</text>
+  <line x1="710" y1="345" x2="1210" y2="345" stroke="#E2E8F0" stroke-dasharray="4,4"/>
+  <text x="702" y="349" text-anchor="end" class="axis">25%</text>
+  <line x1="710" y1="400" x2="1210" y2="400" stroke="#CBD5E1"/>
+  <text x="702" y="404" text-anchor="end" class="axis">0%</text>
+
+  <!-- Apify 6.2% -> h=14 -->
+  <rect x="742" y="386" width="76" height="14" fill="#6366F1" rx="3"/>
+  <text x="780" y="376" text-anchor="middle" class="val">6.2%</text>
+  <text x="780" y="424" text-anchor="middle" class="label">Apify</text>
+  <text x="780" y="440" text-anchor="middle" class="sublabel">1 / 16 keywords</text>
+
+  <!-- Pangolinfo 81.2% -> h=179 -->
+  <rect x="862" y="221" width="76" height="179" fill="#F97316" rx="6"/>
+  <text x="900" y="211" text-anchor="middle" class="val">81.2%</text>
+  <text x="900" y="424" text-anchor="middle" class="label">Pangolinfo</text>
+  <text x="900" y="440" text-anchor="middle" class="sublabel">13 / 16 keywords</text>
+
+  <!-- ScraperAPI 0.0% -> h=2 -->
+  <rect x="982" y="398" width="76" height="2" fill="#3B82F6" rx="1"/>
+  <text x="1020" y="388" text-anchor="middle" class="val">0.0%</text>
+  <text x="1020" y="424" text-anchor="middle" class="label">ScraperAPI</text>
+  <text x="1020" y="440" text-anchor="middle" class="sublabel">0 / 16 keywords</text>
+
+  <!-- SerpApi 81.2% -> h=179 -->
+  <rect x="1102" y="221" width="76" height="179" fill="#10B981" rx="6"/>
+  <text x="1140" y="211" text-anchor="middle" class="val">81.2%</text>
+  <text x="1140" y="424" text-anchor="middle" class="label">SerpApi</text>
+  <text x="1140" y="440" text-anchor="middle" class="sublabel">13 / 16 keywords</text>
+
+  <text x="40" y="512" class="foot">100% aligned 16-keyword cohort. Dedicated SERP ad parsers (Pangolinfo: 138 ads; SerpApi: 132 ads) vs generic scrapers (Apify: 2; ScraperAPI: 0). Expanded 50-kw Pangolinfo run: 438 SP ads (90.0% kw coverage).</text>
+</svg>
