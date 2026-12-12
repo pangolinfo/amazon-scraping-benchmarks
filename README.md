@@ -28,6 +28,12 @@ Measured live against `POST https://scrapeapi.pangolinfo.com/api/v1/scrape` (`am
 
 ## Multi-Provider Evaluation & SP Ad Capture Benchmark (2026-12-12)
 
+
+
+**Read the Full Benchmark Write-Up & Testing Methodology:** [Amazon Scraping API Benchmark 2026 (Monthly Updates) on Pangolinfo Blog](https://www.pangolinfo.com/amazon-scraping-api-benchmark/) ([中文实测全文](https://www.pangolinfo.com/zh/amazon-scraping-api-benchmark-zh/))
+
+![Benchmark Methodology Architecture](reports/charts/chart0_benchmark_methodology_architecture.svg)
+
 Full methodology, 7-provider free-tier onboarding audit, and per-keyword logs: **[`reports/2026-12-12_multi-provider-evaluation.md`](reports/2026-12-12_multi-provider-evaluation.md)**
 
 ### Free-Tier Onboarding Reality (7 Providers, Alphabetical)
