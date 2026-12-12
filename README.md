@@ -9,6 +9,23 @@ An open-source, **Bring-Your-Own-Keys (BYOK)** benchmarking harness for objectiv
 
 ---
 
+## Latest Weekly Live Benchmark (2026-12-12)
+
+Measured live against `POST https://scrapeapi.pangolinfo.com/api/v1/scrape` (`amzProductDetail`, 6 concurrent workers):
+
+| Metric | Measured Result |
+|---|---|
+| **Cohort** | 200 verified US ASINs (8 categories x 25, 4 US ZIPs: `10041 / 90001 / 60601 / 84104`) |
+| **First-Attempt Success (0 Retries)** | 184/200 (92.0%) |
+| **Production Success (With 1 Retry)** | **198/200 (99.0%)** |
+| **Median Latency (p50) / p95** | **7.19s / 20.15s** |
+| **Avg 12-Field Schema Completeness** | **98.5%** |
+
+- **Full Report:** [reports/2026-12-12_benchmark.md](reports/2026-12-12_benchmark.md)
+- **Fixed ASIN Cohort:** [datasets/us_200_asins.csv](datasets/us_200_asins.csv)
+
+---
+
 ## Why This Repo Exists
 
 Most "Best Amazon Scraper API" comparisons only list nominal per-request prices and skip the three metrics that actually determine production cost:
