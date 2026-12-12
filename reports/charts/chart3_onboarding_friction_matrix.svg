@@ -46,7 +46,7 @@
   <text x="365" y="283" class="cell">Stripe Checkout</text>
   <rect x="490" y="265" width="92" height="26" fill="#FEF3C7" rx="13"/>
   <text x="536" y="282" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400E">GATED</text>
-  <text x="604" y="283" class="note">Google sign-in worked, but /dashboard forced redirect to /subscribe -> checkout.stripe.com to unlock.</text>
+  <text x="604" y="283" class="note">Google sign-in worked, but /dashboard forced redirect to /subscribe -&gt; checkout.stripe.com to unlock.</text>
   <rect x="40" y="304" width="1200" height="52" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
   <text x="56" y="335" class="prov">HasData</text>
   <text x="195" y="335" class="cell">$0/mo Free Tier</text>
