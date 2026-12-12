@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="610" viewBox="0 0 1280 610">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #16233B; }
+      .sub { font-size: 13px; fill: #45536B; }
+      .th { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
+      .cap { font-size: 13px; font-weight: 700; fill: #16233B; }
+      .foot { font-size: 11px; fill: #64748B; }
+    </style>
+  </defs>
+  <rect width="1280" height="610" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="1278" height="608" fill="none" stroke="#DCE5F2" stroke-width="1.5"/>
+
+  <text x="40" y="44" class="title">Part D: Amazon &amp; AI Search Vertical Capability Matrix (4 Providers, Alphabetical)</text>
+  <text x="40" y="66" class="sub">Verified 2026-12-12 via Live API Calls · Comparing Commodity Scraping vs. Vertical E-Commerce, Reviews, Patent &amp; AI Endpoints</text>
+
+  <rect x="40" y="100" width="1200" height="48" fill="#16233B"/>
+  <text x="58" y="129" class="th">Data &amp; Intelligence Capability</text>
+  <text x="452" y="129" text-anchor="middle" class="th">Apify</text>
+  <text x="677" y="129" text-anchor="middle" class="th">Pangolinfo</text>
+  <text x="902" y="129" text-anchor="middle" class="th">ScraperAPI</text>
+  <text x="1127" y="129" text-anchor="middle" class="th">SerpApi</text>
+  
+  <rect x="40" y="148" width="1200" height="50" fill="#FFFFFF" stroke="#DCE5F2" stroke-width="0.8"/>
+  <text x="58" y="178" class="cap">Amazon Product Detail (JSON)</text>
+  <rect x="350" y="159" width="205" height="28" fill="#DCFCE7"/><text x="452" y="177" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Supported (97.5%)</text><rect x="575" y="159" width="205" height="28" fill="#DCFCE7"/><text x="677" y="177" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Supported (95.8% - 98.5%)</text><rect x="800" y="159" width="205" height="28" fill="#DCFCE7"/><text x="902" y="177" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Supported (95.8%)</text><rect x="1025" y="159" width="205" height="28" fill="#DCFCE7"/><text x="1127" y="177" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Supported (91.7%)</text>
+  <rect x="40" y="198" width="1200" height="50" fill="#F8FAFC" stroke="#DCE5F2" stroke-width="0.8"/>
+  <text x="58" y="228" class="cap">Amazon SP Ad Capture (16 Kw)</text>
+  <rect x="350" y="209" width="205" height="28" fill="#FEF3C7"/><text x="452" y="227" text-anchor="middle" font-size="11.2" font-weight="700" fill="#92400E">Limited (2 ads / 6.2%)</text><rect x="575" y="209" width="205" height="28" fill="#DCFCE7"/><text x="677" y="227" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Native (138 ads / 81.2%)</text><rect x="800" y="209" width="205" height="28" fill="#FEE2E2"/><text x="902" y="227" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">0 explicit SP ads</text><rect x="1025" y="209" width="205" height="28" fill="#DCFCE7"/><text x="1127" y="227" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Native (132 ads / 81.2%)</text>
+  <rect x="40" y="248" width="1200" height="50" fill="#FFFFFF" stroke="#DCE5F2" stroke-width="0.8"/>
+  <text x="58" y="278" class="cap">Amazon Reviews & Star Filter</text>
+  <rect x="350" y="259" width="205" height="28" fill="#FEF3C7"/><text x="452" y="277" text-anchor="middle" font-size="11.2" font-weight="700" fill="#92400E">1/10 ASINs (10%)</text><rect x="575" y="259" width="205" height="28" fill="#FEE2E2"/><text x="677" y="277" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Native 10/10 (100% + 1-star)</text><rect x="800" y="259" width="205" height="28" fill="#FEE2E2"/><text x="902" y="277" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">0/10 (Blocked)</text><rect x="1025" y="259" width="205" height="28" fill="#FEE2E2"/><text x="1127" y="277" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported Engine</text>
+  <rect x="40" y="298" width="1200" height="50" fill="#F8FAFC" stroke="#DCE5F2" stroke-width="0.8"/>
+  <text x="58" y="328" class="cap">Multi-Retailer Reviews (8 Sites)</text>
+  <rect x="350" y="309" width="205" height="28" fill="#FEF3C7"/><text x="452" y="327" text-anchor="middle" font-size="11.2" font-weight="700" fill="#92400E">Separate Actors</text><rect x="575" y="309" width="205" height="28" fill="#DCFCE7"/><text x="677" y="327" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Native 1-Key (Target/BestBuy)</text><rect x="800" y="309" width="205" height="28" fill="#FEF3C7"/><text x="902" y="327" text-anchor="middle" font-size="11.2" font-weight="700" fill="#92400E">Limited Templates</text><rect x="1025" y="309" width="205" height="28" fill="#FEE2E2"/><text x="1127" y="327" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text>
+  <rect x="40" y="348" width="1200" height="50" fill="#FFFFFF" stroke="#DCE5F2" stroke-width="0.8"/>
+  <text x="58" y="378" class="cap">Amazon Alexa / Rufus AI Q&A</text>
+  <rect x="350" y="359" width="205" height="28" fill="#FEE2E2"/><text x="452" y="377" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text><rect x="575" y="359" width="205" height="28" fill="#DCFCE7"/><text x="677" y="377" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Native 20/20 (100%, 11.75s)</text><rect x="800" y="359" width="205" height="28" fill="#FEE2E2"/><text x="902" y="377" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text><rect x="1025" y="359" width="205" height="28" fill="#FEE2E2"/><text x="1127" y="377" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text>
+  <rect x="40" y="398" width="1200" height="50" fill="#F8FAFC" stroke="#DCE5F2" stroke-width="0.8"/>
+  <text x="58" y="428" class="cap">Google AI Overview + Citations</text>
+  <rect x="350" y="409" width="205" height="28" fill="#FEF3C7"/><text x="452" y="427" text-anchor="middle" font-size="11.2" font-weight="700" fill="#92400E">Custom Actor</text><rect x="575" y="409" width="205" height="28" fill="#DCFCE7"/><text x="677" y="427" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Native Live (p50 12.25s)</text><rect x="800" y="409" width="205" height="28" fill="#FEE2E2"/><text x="902" y="427" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Organic SERP Only</text><rect x="1025" y="409" width="205" height="28" fill="#DCFCE7"/><text x="1127" y="427" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Native Engine</text>
+  <rect x="40" y="448" width="1200" height="50" fill="#FFFFFF" stroke="#DCE5F2" stroke-width="0.8"/>
+  <text x="58" y="478" class="cap">AMZ Niche / POE Market Data</text>
+  <rect x="350" y="459" width="205" height="28" fill="#FEE2E2"/><text x="452" y="477" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text><rect x="575" y="459" width="205" height="28" fill="#DCFCE7"/><text x="677" y="477" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Native 3/3 (100%, 1.2-2.5s)</text><rect x="800" y="459" width="205" height="28" fill="#FEE2E2"/><text x="902" y="477" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text><rect x="1025" y="459" width="205" height="28" fill="#FEE2E2"/><text x="1127" y="477" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text>
+  <rect x="40" y="498" width="1200" height="50" fill="#F8FAFC" stroke="#DCE5F2" stroke-width="0.8"/>
+  <text x="58" y="528" class="cap">WIPO Design Patent / TRO API</text>
+  <rect x="350" y="509" width="205" height="28" fill="#FEE2E2"/><text x="452" y="527" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text><rect x="575" y="509" width="205" height="28" fill="#DCFCE7"/><text x="677" y="527" text-anchor="middle" font-size="11.2" font-weight="700" fill="#166534">Native Live (0.78s IRN*)</text><rect x="800" y="509" width="205" height="28" fill="#FEE2E2"/><text x="902" y="527" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text><rect x="1025" y="509" width="205" height="28" fill="#FEE2E2"/><text x="1127" y="527" text-anchor="middle" font-size="11.2" font-weight="700" fill="#991B1B">Unsupported</text>
+
+  <text x="40" y="578" class="foot">*WIPO /api/v3/wipo verified live in 0.78s for exact IRN lookup; broad US fuzzy prod searches require Locarno class (lcs) or id_search narrowing. Multi-Retailer Reviews verified live on Target (4.75s, 20 reviews) &amp; Best Buy (2.65s, 348 pages).</text>
+</svg>
