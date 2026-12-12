@@ -63,6 +63,29 @@ Only 4 of 7 providers allowed genuine card-free self-serve testing on 2026-12-12
 
 ![SP Ad Capture Comparison](reports/charts/chart2_sp_ad_capture_comparison.svg)
 
+
+
+**Part C — Amazon Customer Reviews Extraction (`N = 10` Stratified US ASINs):**
+
+| Provider (Alphabetical) | ASINs Returning Reviews | Avg Reviews / ASIN | Deep Filter (`one_star`, 2 pages) | Median Latency |
+|---|---:|---:|---|---:|
+| **Apify** (`junglee/amazon-reviews-scraper`, async) | 1/10 (10.0%) | 1.0 | Limited on free actor | 17.44s *(batch)* |
+| **Pangolinfo** (`amzReviewV2`, REST) | 10/10 (100.0%) | 10.0 | Verified (20 1-star reviews in 11.09s) | 11.97s |
+| **ScraperAPI** (`/structured/amazon/review`, REST) | 0/10 (0.0%) | 0.0 | Blocked (404 login wall) | N/A |
+| **SerpApi** (`engine=amazon_reviews`) | Unsupported | N/A | Unsupported | N/A |
+
+![Part C Amazon Reviews API Comparison](reports/charts/chart4_reviews_api_comparison.svg)
+
+**Part D — Vertical E-Commerce & AI Search Capabilities (Verified Live 2026-12-12):**
+
+![Part D Vertical Capability Matrix](reports/charts/chart5_vertical_capability_matrix.svg)
+
+- **Amazon Alexa / Rufus AI Q&A (`amazonAlexa`):** 20/20 (100.0%, zero retries), `p50 = 11.75s`, `p95 = 13.26s`, avg 470.2 chars/answer.
+- **AMZ Niche / POE Market Data (`/api/v1/amzscope/niches/filter`):** 3/3 (100.0%), `1.24s–2.50s` latency.
+- **Multi-Retailer Reviews (8 Platforms, 1 API Key):** Verified live on Target (`4.75s`, 20 reviews) and Best Buy (`2.65s`, 348 pages) alongside Amazon 10/10.
+- **Google AI Overview + Citations (`googleSearch`):** 5/6 HTTP 200 (`p50 = 12.25s`), 100% of completed queries returned AI Overview + 2–5 citation links.
+- **WIPO Design Patent / TRO API (`/api/v3/wipo`):** Verified live in `0.78s` (`code: 0`) for exact IRN patent lookups; broad US fuzzy `prod` queries require `lcs` or `id_search` narrowing.
+
 *Large-sample Pangolinfo stress test (2026-12-12): `200` US ASINs -> `198/200 (99.0%)` (1 retry), `p50 = 7.19s`, `98.5%` 12-field schema; `50` US Commercial Keywords -> `50/50 (100%)`, `p50 = 4.72s`, `438` SP ads (`8.76`/kw), `45/50 (90.0%)` keywords with >= 1 SP ad.*
 
 ---
