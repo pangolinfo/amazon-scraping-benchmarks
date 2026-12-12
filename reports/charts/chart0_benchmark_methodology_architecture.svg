@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460">
+  <defs>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      .title { font-size: 20px; font-weight: 700; fill: #16233B; }
+      .sub { font-size: 13px; fill: #45536B; }
+      .box-kicker { font-size: 11px; font-weight: 700; fill: #FF9900; letter-spacing: 0.8px; }
+      .box-title { font-size: 15px; font-weight: 700; fill: #16233B; }
+      .box-item { font-size: 12px; fill: #45536B; }
+      .box-bold { font-size: 12px; font-weight: 700; fill: #16233B; }
+      .foot { font-size: 11.5px; fill: #64748B; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="460" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="1278" height="458" fill="none" stroke="#DCE5F2" stroke-width="1.5"/>
+
+  <text x="40" y="44" class="title">Reproducible Benchmark Architecture &amp; Fair-Comparison Pipeline</text>
+  <text x="40" y="66" class="sub">Standardized test harness used for the monthly Amazon Scraping API evaluation (open-sourced at github.com/pangolinfo/amazon-scraping-benchmarks)</text>
+
+  <!-- Stage 1 -->
+  <rect x="40" y="102" width="265" height="292" fill="#F2F7FD" stroke="#DCE5F2" stroke-width="1.2"/>
+  <text x="58" y="130" class="box-kicker">STAGE 1 · FIXED COHORT</text>
+  <text x="58" y="154" class="box-title">Stratified US Test Inputs</text>
+  <line x1="58" y1="168" x2="287" y2="168" stroke="#DCE5F2"/>
+  <text x="58" y="194" class="box-bold">Part A (Product Detail):</text>
+  <text x="58" y="213" class="box-item">24 US ASINs (8 categories x 3)</text>
+  <text x="58" y="231" class="box-item">From public us_200_asins.csv</text>
+  <text x="58" y="264" class="box-bold">Part B (SERP &amp; SP Ads):</text>
+  <text x="58" y="283" class="box-item">16 aligned US commercial terms</text>
+  <text x="58" y="301" class="box-item">Identical list across all 4 APIs</text>
+  <text x="58" y="334" class="box-bold">Stress Test (Pangolinfo):</text>
+  <text x="58" y="353" class="box-item">200 ASINs + 50 US Keywords</text>
+  <text x="58" y="371" class="box-item">Removes small-sample variance</text>
+
+  <line x1="305" y1="248" x2="345" y2="248" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <rect x="352" y="102" width="265" height="292" fill="#F2F7FD" stroke="#DCE5F2" stroke-width="1.2"/>
+  <text x="370" y="130" class="box-kicker">STAGE 2 · CONTROLLED RUNNER</text>
+  <text x="370" y="154" class="box-title">Fair Execution Harness</text>
+  <line x1="370" y1="168" x2="599" y2="168" stroke="#DCE5F2"/>
+  <text x="370" y="194" class="box-bold">Account Policy:</text>
+  <text x="370" y="213" class="box-item">Fresh self-serve free-tier keys</text>
+  <text x="370" y="231" class="box-item">Zero paid enterprise priority</text>
+  <text x="370" y="264" class="box-bold">REST APIs (3 Providers):</text>
+  <text x="370" y="283" class="box-item">4 concurrent workers, 1 retry</text>
+  <text x="370" y="301" class="box-item">US Geo / ZIP 10041 targeting</text>
+  <text x="370" y="334" class="box-bold">Actor Model (Apify):</text>
+  <text x="370" y="353" class="box-item">Single batch Part A (21.2s)</text>
+  <text x="370" y="371" class="box-item">Full async poll Part B (344.6s)</text>
+
+  <line x1="617" y1="248" x2="657" y2="248" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <rect x="664" y="102" width="265" height="292" fill="#F2F7FD" stroke="#DCE5F2" stroke-width="1.2"/>
+  <text x="682" y="130" class="box-kicker">STAGE 3 · 7 PROVIDERS AUDITED</text>
+  <text x="682" y="154" class="box-title">Alphabetical Evaluation</text>
+  <line x1="682" y1="168" x2="911" y2="168" stroke="#DCE5F2"/>
+  <text x="682" y="194" class="box-bold">Passed Card-Free (4/7):</text>
+  <text x="682" y="213" class="box-item">- Apify ($5/mo Free)</text>
+  <text x="682" y="231" class="box-item">- Pangolinfo (60 Credits/mo)</text>
+  <text x="682" y="249" class="box-item">- ScraperAPI (1,000 Credits/mo)</text>
+  <text x="682" y="267" class="box-item">- SerpApi (250 Searches/mo)</text>
+  <text x="682" y="302" class="box-bold">Onboarding Blocked (3/7):</text>
+  <text x="682" y="321" class="box-item">- Bright Data ($0 / Suspended)</text>
+  <text x="682" y="339" class="box-item">- Canopy API (Stripe Gate)</text>
+  <text x="682" y="357" class="box-item">- HasData (Workspace Error)</text>
+
+  <line x1="929" y1="248" x2="969" y2="248" stroke="#94A3B8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4 -->
+  <rect x="976" y="102" width="264" height="292" fill="#16233B" stroke="#16233B" stroke-width="1.2"/>
+  <text x="994" y="130" class="box-kicker">STAGE 4 · OPEN VERIFICATION</text>
+  <text x="994" y="154" font-size="15" font-weight="700" fill="#FFFFFF">Normalized Scoring</text>
+  <line x1="994" y1="168" x2="1222" y2="168" stroke="#334155"/>
+  <text x="994" y="194" font-size="12" font-weight="700" fill="#FFFFFF">4 Core Metrics:</text>
+  <text x="994" y="214" font-size="12" fill="#CBD5E1">1. HTTP 200 &amp; Payload Validity</text>
+  <text x="994" y="234" font-size="12" fill="#CBD5E1">2. Latency (p50 / p95 seconds)</text>
+  <text x="994" y="254" font-size="12" fill="#CBD5E1">3. 10-Field Schema Completeness</text>
+  <text x="994" y="274" font-size="12" fill="#CBD5E1">4. Explicit SP Ad Count &amp; Share</text>
+  <text x="994" y="312" font-size="12" font-weight="700" fill="#FF9900">Cadence &amp; Transparency:</text>
+  <text x="994" y="332" font-size="12" fill="#CBD5E1">- Monthly 1st: 4-API Re-Test</text>
+  <text x="994" y="352" font-size="12" fill="#CBD5E1">- Weekly Mon: 200-ASIN Run</text>
+  <text x="994" y="372" font-size="12" fill="#CBD5E1">- Public GitHub Logs &amp; CSV</text>
+
+  <text x="40" y="432" class="foot">Methodology verified 2026-12-12. All providers listed strictly in alphabetical order. Zero paid sponsorship or custom enterprise whitelisting used.</text>
+</svg>
