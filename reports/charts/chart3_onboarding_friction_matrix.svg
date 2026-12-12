@@ -25,14 +25,14 @@
   <text x="365" y="129" class="th">Card Required?</text>
   <text x="536" y="129" text-anchor="middle" class="th">Status</text>
   <text x="604" y="129" class="th">Observed Onboarding &amp; Testing Reality (2026-12-12)</text>
-  
+
   <rect x="40" y="148" width="1200" height="52" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8"/>
   <text x="56" y="179" class="prov">Apify</text>
   <text x="195" y="179" class="cell">$5/mo Free Plan</text>
   <text x="365" y="179" class="cell">No</text>
   <rect x="490" y="161" width="92" height="26" fill="#DCFCE7" rx="13"/>
   <text x="536" y="178" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">PASSED</text>
-  <text x="604" y="179" class="note">Instant Google sign-in; 90-day API token created; batched Actor completed Part A (21.2s) & Part B async (344.6s).</text>
+  <text x="604" y="179" class="note">Instant Google sign-in; 90-day API token created; batched Actor completed Part A (21.2s) &amp; Part B async (344.6s).</text>
   <rect x="40" y="200" width="1200" height="52" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
   <text x="56" y="231" class="prov">Bright Data</text>
   <text x="195" y="231" class="cell">Free trial advertised</text>
@@ -60,7 +60,7 @@
   <text x="365" y="387" class="cell">No</text>
   <rect x="490" y="369" width="92" height="26" fill="#DCFCE7" rx="13"/>
   <text x="536" y="386" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">PASSED</text>
-  <text x="604" y="387" class="note">Instant API key; real-time REST (amzProductDetail & amzKeyword) with US ZIP 10041 completed 40/40.</text>
+  <text x="604" y="387" class="note">Instant API key; real-time REST (amzProductDetail &amp; amzKeyword) with US ZIP 10041 completed 40/40.</text>
   <rect x="40" y="408" width="1200" height="52" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="0.8"/>
   <text x="56" y="439" class="prov">ScraperAPI</text>
   <text x="195" y="439" class="cell">1,000 Credits/mo</text>
