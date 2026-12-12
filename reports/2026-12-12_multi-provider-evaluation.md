@@ -8,6 +8,8 @@
 >
 > **Fairness & Methodology Notes:** All benchmarked providers were evaluated on the exact same 24 ASINs and 16 keywords on 2026-12-12 using official free-tier developer accounts. Real-time REST APIs (`Pangolinfo`, `ScraperAPI`, `SerpApi`) ran with 4 concurrent workers and 1 retry on transient failure. `Apify` (`junglee/Amazon-crawler`) ran as a single batched Actor for Part A (so Actor cold-start overhead was not penalized 24 times) and as a full asynchronous Actor run (`344.6s`, `SUCCEEDED`, 320 items) for Part B, verifying its nested `categoryPageData.isSponsored` boolean field.
 
+**Full Write-Up & Testing Environment:** [Read the original article on Pangolinfo Blog](https://www.pangolinfo.com/amazon-scraping-api-benchmark/) ([中文全文](https://www.pangolinfo.com/zh/amazon-scraping-api-benchmark-zh/))
+
 ---
 
 ## 1. Developer Onboarding & Free-Tier Reality Audit (7 Providers)
