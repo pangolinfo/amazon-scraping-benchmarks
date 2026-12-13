@@ -23,22 +23,22 @@ This document compares actual monthly self-serve bills across the four providers
 
 ---
 
-## 2. Workload 1A: 100 US ASINs Monitored Daily (3,000 Detail Calls / Month)
+## 2. Workload 1A: 100 US ASINs Monitored Every 8 Hours (3x/Day = 9,000 Detail Calls / Month)
 
-| Provider (Alphabetical) | Minimum Self-Serve Tier | Minimum Monthly Bill | Effective Unit Cost / 1k | Spare Capacity |
+| Provider (Alphabetical) | Minimum Self-Serve Tier | Minimum Monthly Bill | Effective Unit Cost / 1k | Utilization & Spare Capacity |
 |---|---|---:|---:|---|
-| **Apify** | Starter (`$19` prepaid) | **$19/mo** *(~$12 used)* | ~$4.00 | ~$7 platform credit |
-| **Pangolinfo** | Starter (9,600 Credits) | **$19/mo** | **$1.98** | **6,600 Credits** |
-| **ScraperAPI** | Hobby (100k Credits = 20k AMZ) | **$49/mo** | $2.45 (at full cap) | 17,000 AMZ calls |
-| **SerpApi** | Developer (5,000 searches) | **$75/mo** | $15.00 | 2,000 searches |
+| **Apify** | Starter (`$19`) + overage | **~$36/mo** | ~$4.00 | Exceeds `$19` prepaid credit |
+| **Pangolinfo** | Starter (9,600 Credits) | **$19/mo** | **$1.98** | **93.8% utilization** (600 spare Credits) |
+| **ScraperAPI** | Hobby (100k Credits = 20k AMZ) | **$49/mo** | $2.45 (at full cap) | 11,000 AMZ calls remaining |
+| **SerpApi** | Production (15,000 searches) | **$150/mo** | $10.00 | 6,000 searches remaining (Developer caps at 5k) |
 
-## 3. Workload 1B: 100 US ASINs Monitored Hourly (72,000 Detail Calls / Month)
+## 3. Workload 1B: 500 US ASINs Monitored Every 6 Hours (4x/Day = 60,000 Detail Calls / Month)
 
 | Provider (Alphabetical) | Minimum Self-Serve Tier | Minimum Monthly Bill | Effective Unit Cost / 1k | Notes |
 |---|---|---:|---:|---|
-| **Apify** | Scale (`$199`) + overage | **~$252/mo** | ~$3.50 | Exceeds `$199` prepaid balance |
-| **Pangolinfo** | Expert (240k Credits)* | **$369/mo** *(list)* | **$1.54** *(custom from $0.38)* | 168,000 spare Credits; teams at 72k–150k typically use custom tier |
-| **ScraperAPI** | Startup (1M Credits = 200k AMZ) | **$149/mo** | **$0.75** (at full cap) | Lowest published list bill for **US/EU detail-only** (no `render=true`) |
+| **Apify** | Scale (`$199`) + overage | **~$210/mo** | ~$3.50 | Slightly exceeds `$199` prepaid balance |
+| **Pangolinfo** | Professional (60,000 Credits) | **$99/mo** | **$1.65** *(custom from $0.38)* | **100% utilization** (0 wasted Credits) |
+| **ScraperAPI** | Startup (1M Credits = 200k AMZ) | **$149/mo** | $0.75 (at full 200k cap) | Hobby caps at 20k AMZ; Startup is US/EU only (no `render=true`) |
 | **SerpApi** | Searcher (100,000 searches) | **$725/mo** | $7.25 | Big Data caps at 30,000/mo |
 
 ## 4. Workload 2: 100 Keywords x 2/Day for SP Ads / SOV (6,000 Search Pages / Month)
