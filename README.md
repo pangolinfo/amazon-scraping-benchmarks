@@ -30,7 +30,11 @@ Measured live against `POST https://scrapeapi.pangolinfo.com/api/v1/scrape` (`am
 
 
 
-**Read the Full Benchmark Write-Up & Testing Methodology:** [Amazon Scraping API Benchmark 2026 (Monthly Updates) on Pangolinfo Blog](https://www.pangolinfo.com/amazon-scraping-api-benchmark/) ([中文实测全文](https://www.pangolinfo.com/zh/amazon-scraping-api-benchmark-zh/))
+**Read the Full Benchmark Write-Up & Pricing Comparison:**
+- **Performance Benchmark (Monthly Updates):** [Amazon Scraping API Benchmark 2026](https://www.pangolinfo.com/amazon-scraping-api-benchmark/) ([中文实测全文](https://www.pangolinfo.com/zh/amazon-scraping-api-benchmark-zh/))
+- **100-ASIN & 100-Keyword Cost Comparison (Verified 2026-12-13):** [`pricing-comparison.md`](pricing-comparison.md) · [English Cost Guide](https://www.pangolinfo.com/amazon-scraping-api-pricing-comparison/) ([中文价格对比](https://www.pangolinfo.com/zh/amazon-scraping-api-pricing-comparison-zh/))
+
+> **Production Selection Boundary:** The `24`-ASIN, `16`-keyword, and `10`-review head-to-head below is a **small-scale performance and field-capability snapshot**, not a standalone procurement verdict. Real production selection must also weigh **unit pricing / monthly TCO** (see [`pricing-comparison.md`](pricing-comparison.md)), high-concurrency SLA, failed-request billing, support turnaround, and whether one vendor covers your full stack (such as Amazon Reviews past the login wall and Google AI Overview).
 
 ![Benchmark Methodology Architecture](reports/charts/chart0_benchmark_methodology_architecture.svg)
 
