@@ -1,0 +1,42 @@
+{
+  "title": "Empirical Live Benchmark of 7 Amazon Scraping & E-Commerce Data APIs (2026): Free-Tier Accessibility, Schema Completeness, Sponsored Ad Capture, and Review Pagination",
+  "upload_type": "dataset",
+  "publication_date": "2026-12-14",
+  "description": "<p>Reproducible empirical benchmark suite and dataset evaluating 7 commercial Amazon and e-commerce web scraping APIs (Apify, Bright Data, Canopy API, HasData, Pangolinfo, ScraperAPI, and SerpApi) tested in December 2026. Covers: (1) cardless free-tier onboarding verification; (2) 24-ASIN and 200-ASIN US product detail schema completeness and latency percentiles; (3) 16-keyword and 50-keyword Sponsored Products (SP) ad capture accuracy; (4) 10-ASIN paginated customer review extraction behind Amazon's review authentication wall; and (5) multi-platform review and Google AI Overview extraction latency. Full methodology and analysis published at <a href=\"https://www.pangolinfo.com/amazon-scraping-api-benchmark/\">https://www.pangolinfo.com/amazon-scraping-api-benchmark/</a>.</p>",
+  "creators": [
+    {
+      "name": "Pangolinfo Engineering Team",
+      "affiliation": "PANGOLIN INFO TECH PTE. LTD."
+    }
+  ],
+  "access_right": "open",
+  "license": "MIT",
+  "keywords": [
+    "e-commerce data extraction",
+    "Amazon scraping API benchmark",
+    "Sponsored Products ad detection",
+    "Voice of Customer reviews API",
+    "Model Context Protocol",
+    "Google AI Overview SERP"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://www.pangolinfo.com/amazon-scraping-api-benchmark/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://www.pangolinfo.com/amazon-reviews-api-benchmark/",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-technicalnote"
+    },
+    {
+      "scheme": "url",
+      "identifier": "https://github.com/pangolinfo/amazon-scraping-benchmarks",
+      "relation": "isIdenticalTo",
+      "resource_type": "software"
+    }
+  ]
+}
