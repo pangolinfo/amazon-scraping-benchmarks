@@ -9,6 +9,19 @@ An open-source, **Bring-Your-Own-Keys (BYOK)** benchmarking harness for objectiv
 
 ---
 
+## Pangolinfo Open Research Datasets (2027 Edition · MIT License · Zero PII)
+
+All datasets below are live-captured, reproducible e-commerce and AI-search benchmarks released under the **MIT License** with permanent CERN Zenodo DOIs (data captured late December 2026 for our 2027 Edition benchmark series):
+
+| # | Dataset (2027 Edition) | Sample Size & Scope | CERN Zenodo DOI | HuggingFace | Kaggle | Figshare DOI |
+| :-: | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | **Amazon Scraping API Benchmark** | 200-ASIN live accuracy, latency & cost benchmark | [10.5281/zenodo.25195694](https://zenodo.org/records/25195694) | [Pangolinfo Org](https://huggingface.co/Pangolinfo) | [Pangolinfo Profile](https://www.kaggle.com/pangolinfo) | — |
+| **2** | **Enterprise E-Commerce & Social Data API Blind PoC** | 327 zero-retry calls across 9 marketplaces & 5 social platforms | [10.5281/zenodo.25630989](https://zenodo.org/records/25630989) | [HF Dataset](https://huggingface.co/datasets/Pangolinfo/ecommerce-social-data-api-blind-poc-2026) | [Kaggle Dataset](https://www.kaggle.com/datasets/pangolinfo/e-commerce-and-social-api-blind-poc-benchmark-2026) | [10.6084/m9.figshare.35494570](https://figshare.com/articles/dataset/Enterprise_E-Commerce_Social_Data_API_Blind_PoC_Benchmark_Dataset_2026_327_Zero-Retry_Calls_Across_9_Marketplaces_5_Social_Platforms/35494570) |
+| **3** | **US Google AI Overview Trigger & Citation Landscape** | 150 live US queries, 297 AI Overview citations & Top-10 organic overlap | [10.5281/zenodo.25644734](https://zenodo.org/records/25644734) | [HF Dataset](https://huggingface.co/datasets/Pangolinfo/google-ai-overview-citations-landscape-2026) | [Kaggle Dataset](https://www.kaggle.com/datasets/pangolinfo/google-ai-overview-citations-landscape-2026) | Reserved (`10.6084/m9.figshare.35494588`) |
+| **4** | **US Multi-Platform E-Commerce Reviews & Star-Distribution Dataset** | **10,340 zero-PII reviews** across 245 products & **6 US retailers** (Target, Home Depot, Walmart, Lowe's, Costco, Best Buy) | [10.5281/zenodo.25646005](https://zenodo.org/records/25646005) | [HF Dataset](https://huggingface.co/datasets/Pangolinfo/us-multi-platform-ecommerce-reviews-10k-2026) | [Kaggle Dataset](https://www.kaggle.com/datasets/pangolinfo/us-multi-platform-e-commerce-reviews-10k-2026) | — |
+
+---
+
 ## Latest Weekly Live Benchmark (2026-12-21)
 
 Measured live against `POST https://scrapeapi.pangolinfo.com/api/v1/scrape` (`amzProductDetail`, 6 concurrent workers):
